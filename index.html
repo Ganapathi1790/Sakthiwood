@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sakthi Wood — Handcrafted Wood Products</title>
+  <title>Sakthivel Wood Workshop — Handcrafted Wood Products</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -32,16 +32,16 @@
 
   <!-- 1. HEADER: Brand name + Language Toggle + Cart button -->
   <header class="bg-white border-b border-stone-200 sticky top-0 z-20">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-2 sm:gap-4">
-      <div class="flex items-center gap-2.5 min-w-0">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-2.5 sm:py-0 sm:h-16 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 sm:gap-4">
+      <div class="flex items-center gap-2.5">
         <span class="w-8 h-8 rounded-lg wood-accent text-white flex items-center justify-center font-bold text-sm shrink-0">S</span>
-        <div class="truncate">
-          <h1 id="brandName" class="text-base sm:text-lg font-bold leading-tight text-stone-900">Sakthi Wood</h1>
+        <div>
+          <h1 id="brandName" class="text-[15px] sm:text-lg font-bold leading-snug text-stone-900">Sakthivel Wood Workshop</h1>
           <p id="brandTagline" class="text-xs text-stone-500 hidden sm:block">Handcrafted Wood Goods</p>
         </div>
       </div>
 
-      <div class="flex items-center gap-2 shrink-0">
+      <div class="flex items-center justify-between sm:justify-end gap-2 shrink-0">
         <!-- Bilingual Toggle: English / தமிழ் -->
         <div class="inline-flex rounded-lg border border-stone-300 bg-stone-50 p-0.5 text-xs font-semibold" role="group" aria-label="Language switcher">
           <button id="langEnBtn" type="button" class="px-2.5 py-1 rounded-md transition">EN</button>
@@ -96,7 +96,7 @@
   <footer class="border-t border-stone-200 bg-white py-6 mt-8">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-stone-600">
       <div class="text-center sm:text-left">
-        <p id="footerBrand" class="font-semibold text-stone-900 text-sm">Sakthi Wood</p>
+        <p id="footerBrand" class="font-semibold text-stone-900 text-sm">Sakthivel Wood Workshop</p>
         <p id="footerAddress" class="mt-0.5">Pondicherry Main Road, Kondur - 605106</p>
       </div>
       <div class="flex flex-wrap items-center justify-center sm:justify-end gap-3">
@@ -320,8 +320,8 @@
     // All UI text in English and Tamil
     const uiText = {
       en: {
-        pageTitle: 'Sakthi Wood — Handcrafted Wood Products',
-        brandName: 'Sakthi Wood',
+        pageTitle: 'Sakthivel Wood Workshop — Handcrafted Wood Products',
+        brandName: 'Sakthivel Wood Workshop',
         brandTagline: 'Handcrafted Wood Goods',
         cart: 'Cart',
         heroTitle: 'Our Wooden Collection',
@@ -372,8 +372,8 @@
         toastCopied: 'Order summary copied!'
       },
       ta: {
-        pageTitle: 'சக்தி வுட் — கைவினை மரப் பொருட்கள்',
-        brandName: 'சக்தி வுட்',
+        pageTitle: 'சக்திவேல் வுட் வொர்க்ஷாப் — கைவினை மரப் பொருட்கள்',
+        brandName: 'சக்திவேல் வுட் வொர்க்ஷாப்',
         brandTagline: 'கைவினை மரத் தயாரிப்புகள்',
         cart: 'கூடை',
         heroTitle: 'எங்கள் மரத் தயாரிப்புகள்',
@@ -1317,8 +1317,8 @@
       });
 
       const greeting = currentLang === 'ta'
-        ? 'வணக்கம் சக்தி வுட்! நான் ஆர்டர் / விலை விவரம் கேட்க விரும்புகிறேன்.'
-        : "Hello Sakthi Wood! I'd like to place an order / get a quote.";
+        ? 'வணக்கம் சக்திவேல் வுட் வொர்க்ஷாப்! நான் ஆர்டர் / விலை விவரம் கேட்க விரும்புகிறேன்.'
+        : "Hello Sakthivel Wood Workshop! I'd like to place an order / get a quote.";
 
       lastOrderSummary =
         `${greeting}\n\n` +
